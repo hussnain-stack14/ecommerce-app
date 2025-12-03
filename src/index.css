@@ -1,0 +1,4 @@
+@import "tailwindcss";
+a.active {
+  @apply underline;
+}
